@@ -1,0 +1,166 @@
+{
+ "horizonte-hero": {
+  "w": 2720,
+  "h": 1530,
+  "widths": [
+   900,
+   1600,
+   2560
+  ]
+ },
+ "plateia-hero": {
+  "w": 2720,
+  "h": 1530,
+  "widths": [
+   900,
+   1600,
+   2560
+  ]
+ },
+ "plateia-interp": {
+  "w": 1752,
+  "h": 2336,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "prisma-hero": {
+  "w": 2720,
+  "h": 1530,
+  "widths": [
+   900,
+   1600,
+   2560
+  ]
+ },
+ "horizonte-interp": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "horizonte-remote": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "plateia-remote": {
+  "w": 1752,
+  "h": 2336,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "horizonte-web": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "horizonte-written": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "plateia-written": {
+  "w": 1752,
+  "h": 2336,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "prisma-interp": {
+  "w": 1530,
+  "h": 1912,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "prisma-remote": {
+  "w": 1714,
+  "h": 2142,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "horizonte-partners": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "plateia-web": {
+  "w": 1752,
+  "h": 2336,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "prisma-written": {
+  "w": 1530,
+  "h": 1912,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "plateia-visit": {
+  "w": 1752,
+  "h": 2336,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "horizonte-visit": {
+  "w": 2336,
+  "h": 1752,
+  "widths": [
+   900,
+   1600
+  ]
+ },
+ "prisma-web": {
+  "w": 1530,
+  "h": 1912,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "prisma-visit": {
+  "w": 1530,
+  "h": 1912,
+  "widths": [
+   700,
+   1300
+  ]
+ },
+ "plateia-close": {
+  "w": 2720,
+  "h": 1530,
+  "widths": [
+   900,
+   1600,
+   2560
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Global Words: three versions to choose from</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400..600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0c2340;--soft:#4b5f78;--g:clamp(20px,4.6vw,76px)}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Red Hat Display","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px;padding:32px var(--g)}header img{display:block;width:180px;height:auto}h1{margin:0;font-size:clamp(22px,2vw,28px);line-height:1.2;font-weight:500;letter-spacing:-.02em}
+main{display:grid;gap:clamp(56px,7vw,110px);padding:0 var(--g) 96px}
+article{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);gap:26px clamp(28px,4vw,72px);align-items:center}
+.view{display:block;overflow:hidden;border-radius:24px;box-shadow:0 2px 6px #0c234014,0 30px 70px -20px #0c234047}.view img{display:block;width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.view:hover img{transform:scale(1.025)}
+a:focus-visible{outline:3px solid #1f63c4;outline-offset:4px}
+h2{margin:0 0 14px;font-size:clamp(40px,4.4vw,72px);line-height:1;font-weight:500;letter-spacing:-.04em}p{margin:0;max-width:36ch;color:var(--soft)}
+.open{display:inline-flex;align-items:center;min-height:54px;margin:28px 0 14px;padding:0 30px;border-radius:99px;background:var(--ink);color:#fff;font-weight:560;text-decoration:none;transition:background .2s}.open:hover{background:#1c4b88}
+.langs{display:flex;flex-wrap:wrap;gap:0 20px}.langs a{padding:10px 0;color:var(--ink);text-decoration-color:#0c234040;text-underline-offset:5px}.langs a:hover{text-decoration-color:currentColor}
+@media(max-width:860px){article{grid-template-columns:minmax(0,1fr)}.view{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){.view img{transition:none}.view:hover img{transform:none}}
+</style>
+</head>
+<body>
+<header><img src="assets/logo.svg" alt="Global Words" width="194" height="60"><h1>Three versions to choose from</h1></header>
+<main>
+<article><a class="view" href="horizonte/index.html" aria-label="Open Horizonte"><img src="assets/img/cover-horizonte.webp" alt="" width="1280" height="800"></a>
+<div><h2>Horizonte</h2><p>Bright and corporate. Daylight photography, glass panels, and services that open into full detail.</p><a class="open" href="horizonte/index.html">Open Horizonte</a><div class="langs"><a href="horizonte/en.html">English</a><a href="horizonte/es.html">Español</a><a href="horizonte/it.html">Italiano</a></div></div></article>
+<article><a class="view" href="plateia/index.html" aria-label="Open Plateia"><img src="assets/img/cover-plateia.webp" alt="" width="1280" height="800" loading="lazy"></a>
+<div><h2>Plateia</h2><p>Dark and cinematic. The site is seen from the interpreter’s booth, with the people interpreted listed like film credits.</p><a class="open" href="plateia/index.html">Open Plateia</a><div class="langs"><a href="plateia/en.html">English</a><a href="plateia/es.html">Español</a><a href="plateia/it.html">Italiano</a></div></div></article>
+<article><a class="view" href="prisma/index.html" aria-label="Open Prisma"><img src="assets/img/cover-prisma.webp" alt="" width="1280" height="800" loading="lazy"></a>
+<div><h2>Prisma</h2><p>Fresh and sculptural. Glass speech bubbles in the logo’s blues, services as stacking cards, and the FAQ as a chat.</p><a class="open" href="prisma/index.html">Open Prisma</a><div class="langs"><a href="prisma/en.html">English</a><a href="prisma/es.html">Español</a><a href="prisma/it.html">Italiano</a></div></div></article>
+</main>
+</body>
+</html>
