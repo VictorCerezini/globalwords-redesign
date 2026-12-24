@@ -1,5 +1,6 @@
 """Makes the web copies of the pictures.
    python redesign/src/prepare-images.py <folder with the originals> [name ...]
+Names starting with "site-" are the photos of people from the original website, shown small.
 Writes assets/img/<name>-<width>.webp and records the sizes in assets/img/sizes.json."""
 import json, sys
 from pathlib import Path
@@ -17,7 +18,7 @@ for f in sorted(src.glob('*.jp*g')):
         for strip, y in ((im.crop((0, 0, w, 24)), 0), (im.crop((0, im.height - 24, w, im.height)), gap + im.height)):
             tall.paste(strip.resize((w, 1), Image.BOX).filter(ImageFilter.GaussianBlur(60)).resize((w, gap)), (0, y))
         im = tall
-    widths = [w for w in ((900, 1600, 2560) if im.width > im.height else (700, 1300)) if w <= im.width]
+    widths = [w for w in ((600, 1182, 1600) if f.stem.startswith('site-') else (900, 1600, 2560) if im.width > im.height else (700, 1300)) if w <= im.width]
     for w in widths:
         im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(out / f'{f.stem}-{w}.webp', quality=82, method=5)
     sizes[f.stem] = {'w': im.width, 'h': im.height, 'widths': widths}
