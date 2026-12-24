@@ -28,7 +28,8 @@ export const page = (l, langs) => { const T = l.team, P = l.partners, see = seen
 ${pic('site-company', { at: '(max-width: 900px) 90vw, 46vw', alt: see.company, cls: 'photo' })}
 <p class="vow"><span>${esc(l.commitment[0])}</span><b>${esc(l.commitment[1])}</b></p></section>
 
-<section class="services" id="services"><header><h2>${l.nav.services}</h2><p>${esc(l.tagline)}</p></header>
+<section class="services" id="services"><header><div><h2>${l.nav.services}</h2><p class="big">${esc(l.tagline)}</p></div>
+<figure class="face">${pic('site-operator', { at: '(max-width: 900px) 90vw, 440px', alt: see.operator })}</figure></header>
 <div class="stack">${each(l.services, s => `<article class="${s.id}"><div class="object">${s.id === 'remote' ? pic('site-globe', { at: '(max-width: 900px) 90vw, 38vw', alt: see.globe, cls: 'photo' }) : ''}${glass(s.id)}</div><div class="text"><h3>${esc(s.name)}</h3><div class="parts${s.parts.length > 1 ? ' two' : ''}">${each(s.parts, p => `<div>${p.name ? `<h4>${esc(p.name)}</h4>` : ''}${ps(p.p)}</div>`)}</div></div></article>`)}</div></section>
 
 <section class="team" id="team"><div class="who"><h2>Márcia de Camargo</h2><div><p>${esc(T.founded)}</p><p>${esc(T.now)}</p></div></div>
@@ -44,7 +45,7 @@ ${each(P.groups, g => `<div class="group"><h3>${g.name}</h3>${g.lead ? `<p>${g.l
 
 <section class="faq" id="faq"><h2>${l.nav.faq}</h2><dl>${each(l.faq, q => `<div><dt>${esc(q[0])}</dt><dd>${ps(q[1])}</dd></div>`)}</dl></section>
 
-<section class="contact" id="contact"><div class="side"><h2>${l.nav.contact}</h2><figure class="face">${pic('site-operator', { at: '(max-width: 900px) 90vw, 36vw', alt: see.operator })}</figure>${contactInfo(l)}<a class="btn white" href="${shared.whatsapp[1]}">${icon.wa}${l.contact.wa}</a></div>
+<section class="contact" id="contact"><div class="side"><h2>${l.nav.contact}</h2>${contactInfo(l)}<a class="btn white" href="${shared.whatsapp[1]}">${icon.wa}${l.contact.wa}</a></div>
 <div class="desk"><p>${l.contact.lead}</p>${form(l)}</div>
 <footer><img src="../assets/logo-white.svg" alt="Global Words" width="194" height="60" loading="lazy"><p>© 2009–2026 Global Words. ${l.rights}</p><p>by Victor Cerezini</p></footer></section>
 </main>
